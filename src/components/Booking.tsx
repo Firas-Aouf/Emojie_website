@@ -16,7 +16,7 @@ export function Booking() {
   };
 
   return (
-    <section className="py-24 bg-gradient-to-r from-orange-500 to-yellow-400 min-h-screen">
+    <section className="py-24 bg-gradient-to-r from-green-500 to-yellow-400 min-h-screen">
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto bg-white/90 backdrop-blur-md rounded-2xl p-8 shadow-2xl mt-16">
           <h2 className="text-6xl text-center mb-8">
